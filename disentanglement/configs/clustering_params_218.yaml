@@ -1,0 +1,31 @@
+stage: dbscan_segmentation
+
+dbscan_segmentation:
+  bottleneck_csv: "path/to/tensorboard_experiments/gauss_segment.csv"
+  original_csv: "path/to/folder/global/218_original.csv"
+  output_dir: "disentanglement/data/csv_files_with_binding"
+
+  channel_column: "segment"
+  channel_id: 2
+
+  epsilon: 0.00276767
+  n_neighbors: 2
+  coord_cols: ["x", "y", "z"]
+  metric: "euclidean"
+
+  keep_clusters: [10, 6,7, 0, 37]   
+  skip_noise: true                   
+  strict_index_check: true           
+
+  base_name: "218_original"
+
+  combined_groups_by_ranks:
+    - []
+
+  combined_groups_by_clusters: 
+  - [6,37]
+  - [0, 7]
+
+
+  drop_binding_col: false
+  binding_col_name: "binding_0"

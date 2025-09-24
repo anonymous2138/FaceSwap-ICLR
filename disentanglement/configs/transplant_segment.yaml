@@ -1,0 +1,25 @@
+avatar:
+  local_csv: "path/to/avatar/local/point_cloud_avatar.csv"
+  global_csv: "path/to/avatar/global/point_cloud_global.csv"
+  ply: "path/to/avatar/local/point_cloud.ply"
+  flame_npz: "path/to/avatar/local/flame_param.npz"
+
+object:
+  local_csv: "path/to/object/local/point_cloud_local.csv"
+  global_csv: "path/to/object/global/point_cloud_global.csv"
+  flame_npz: "path/to/object/avatar/local/flame_param.npz"
+
+naming:
+  avatar_label: "A210"
+  segment_label: "beard_dom_10"
+
+output:
+  root_dir: "disentanglement/data/transfer_segment/experiments"
+  group_name: "210_beard"   
+  basename: "merged_avatar"         
+
+experiments:
+  - strategy: replace_triangles
+    params: {min_obj_per_face: 3}
+  # - strategy: overlap_with_opacity
+  #   params: {opacity_alpha: 0, region: triangle}

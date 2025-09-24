@@ -1,0 +1,7 @@
+python avatar_metrics_d3fr.py \
+  --orig_dir ../GaussianAvatars/disentanglement/data/for_metrics/one_view_timestamps/302/original \
+  --mod_dir ../GaussianAvatars/disentanglement/data/for_metrics/one_view_timestamps/302/beard/218 \
+  --json_map ../GaussianAvatars/disentanglement/data/for_metrics/one_view_timestamps/302/original/default_view_camera.json \
+  --device cuda \
+  --pose_format axis-angle \
+  --save_csv wyniki.csv

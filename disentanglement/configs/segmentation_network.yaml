@@ -1,0 +1,33 @@
+path_to_csv_original: "path/to/folder/global/218_original.csv"
+avatar_id: "218"
+
+hidden_layers: [256, 256, 256]
+bottleneck_size: 3
+enable_bottleneck: true
+
+use_bottleneck_loss: false
+use_usage_loss: false
+use_bottleneck_bn: true
+use_gumbel_softmax: true
+bottleneck_loss_weight: 1.1
+gumbel_tau: 1.0
+
+num_levels: 16
+min_res: 16
+max_res: 1024
+log2_hashmap_size: 19
+features_per_level: 2
+implementation: "tcnn"   
+interpolation: null      
+aabb_mins: null          
+aabb_maxs: null          
+
+dropout: 0.0
+learning_rate: 0.001
+
+batch_size: 64
+max_epochs: 20
+patience: 5
+
+tensorboard_path: "path/to/tensorboard_experiments/"
+experiment_name: "experiment_name"
