@@ -2,9 +2,11 @@
 
 
 
+<div align="center">FACEPARTS: SEGMENTATION AND EDITING OF GAUSSIAN SPLATTING AVATARS</div>
+
 <p align="center">
-  <em>Demo (loops):</em><br>
-  <img src="resources/302%20avatar.gif" alt="FacePart demo" width="920">
+  <img src="resources/302%20avatar.gif" alt="FacePart demo" width="920"><br>
+  <sub><i>Examples of FacePart. The GIF represents the avatar with ID 302 from NeRSemble with transferred face elements (moustache, eyes, eyebrows, beard) from avatar with ID 218.</i></sub>
 </p>
 
 ## ABSTRACT
